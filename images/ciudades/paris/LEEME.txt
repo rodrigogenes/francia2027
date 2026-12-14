@@ -1,0 +1,1 @@
+París: guardar fotos JPG como foto-01.jpg hasta foto-100.jpg. No es necesario editar código. Usar fotografías propias o autorizadas.

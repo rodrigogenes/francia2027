@@ -1,0 +1,7 @@
+Colocá aquí las fotografías originales en formato JPG:
+foto-01.jpg
+foto-02.jpg
+foto-03.jpg
+foto-04.jpg
+foto-05.jpg
+No cambies los nombres. Podés borrar este archivo de instrucciones.
