@@ -17,3 +17,6 @@ lodgings.push({"city": "Aeropuerto CDG – última noche", "name": "ibis Paris C
 
 // Configuración reservada en Grenoble (fuente: anuncio Airbnb 1677633336159773525).
 lodgings[2].units=[{name:"Departamento T3",size:"50 m²",description:"Dos dormitorios con cama doble cada uno y sofá cama individual en la sala, zona de estar, cocina equipada y baño privado."},{name:"Departamento T2 con altillo",size:"30 m²",description:"Un dormitorio con cama doble y sofá cama doble en la sala, zona de estar, cocina equipada y baño privado."},{name:"Estudio",size:"20 m²",description:"Ambiente integrado con sofá cama doble, cocina equipada y baño privado."}];
+
+// Pegar aquí el enlace público para responder al formulario de Google.
+const suggestionsFormURL = 'https://docs.google.com/forms/d/e/1FAIpQLSdbS0g-Jx6IIQJXgkHWGRdUdLVAgQMlcOG-IGOMcTb38RbmAw/viewform';
